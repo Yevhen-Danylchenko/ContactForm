@@ -1,0 +1,28 @@
+﻿@model ContactForm.Models.ContactViewModel
+@{
+    ViewData["Title"] = "Success";
+}
+
+<div class="container mt-5">
+    <div class="alert alert-success">
+        <h1 class="alert-heading">@ViewData["Title"]</h1>
+        <p>Your message has been sent successfully!</p>
+    </div>
+
+    <div class="card mt-4">
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0">Message Details</h5>
+        </div>
+        <div class="card-body">
+            <p><strong>Name:</strong> @Model.Name</p>
+            <p><strong>Message:</strong></p>
+            <div class="border rounded p-3 bg-light">
+                @Model.Message
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <a asp-controller="Home" asp-action="Index" class="btn btn-outline-primary">Back to Contact Form</a>
+    </div>
+</div>
